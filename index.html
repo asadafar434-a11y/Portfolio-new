@@ -225,12 +225,16 @@ blockquote{margin:14px 0 0;font:700 18px/1.4 var(--body);padding:10px 14px;backg
  .tabbar{grid-template-columns:repeat(2,1fr)}.tabbar button:nth-child(2){border-right:0}.tabbar button:nth-child(-n+2){border-bottom:var(--bw) solid var(--k)}.flow{grid-template-columns:1fr}
 }
 @media(max-width:560px){.nnav{gap:12px;padding-block:12px}.nlogo{font-size:12px;padding:7px 9px;white-space:nowrap}.nnav nav{gap:12px;min-width:0;overflow-x:auto;font-size:14px}.nnav nav a[data-go=home]{display:none}.nstats{gap:14px}.nstat{min-height:170px;padding:14px}.nfrow{font-size:13px}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+
+.ncontacts{display:flex;flex-wrap:wrap;gap:16px}
+.nfoot .nbtn.wh{box-shadow:6px 6px 0 var(--k)}
+.naddr{margin:0;max-width:none;font-weight:700;font-size:17px}.naddr a{text-decoration-thickness:3px;text-underline-offset:4px;overflow-wrap:anywhere}.naddr a:hover{background:var(--k);color:var(--ye)}
 </style>
 </head>
 <body>
 <header class="nnav"><a class="nlogo" href="#home">ЩУРОВ ЕВГЕНИЙ</a>
 <nav aria-label="Страницы"><a href="#home" data-go="home">Главная</a><a href="#tendex" data-go="tendex">Тендекс</a><a href="#research" data-go="research">Исследование</a></nav>
-<a class="nbtn or sm" href="#home" data-scroll="about">Обо мне →</a>
+<a class="nbtn or sm" href="#contact" data-scroll="contact">Написать →</a>
 <i id="pbar"></i></header>
 <div id="secs" hidden></div><span id="pct" hidden></span>
 <main id="main">
@@ -254,9 +258,10 @@ blockquote{margin:14px 0 0;font:700 18px/1.4 var(--body);padding:10px 14px;backg
  <div class="nhello rv"><h2>ПРИВЕТ,<br>Я ЕВГЕНИЙ</h2><p>Продуктовый дизайнер с шестилетним опытом. Опираюсь на данные и потребности бизнеса, довожу решение от интервью до токенов и кода.</p></div>
  <ol class="nskills rv"><li><b>01</b><span>Сценарии и интерфейсы</span></li><li><b>02</b><span>Figma: переменные, токены, автораскладка</span></li><li><b>03</b><span>Дизайн-системы</span></li><li><b>04</b><span>Архитектура продукта</span></li><li><b>05</b><span>Продуктовая аналитика</span></li><li><b>06</b><span>Исследования</span></li><li><b>07</b><span>А/Б-тесты и гипотезы</span></li><li><b>08</b><span>Передача в разработку</span></li></ol>
 </section>
-<footer class="nfoot" data-sec="Контакт" tabindex="0">
+<footer class="nfoot" id="contact" data-sec="Контакты" tabindex="0">
  <div class="nfin"><h2>ДАВАЙТЕ<br>РАБОТАТЬ</h2>
- <div class="nfrow"><a class="nbtn" href="#tendex">Начать с «Тендекса» →</a><span>Щуров Евгений · портфолио · 2026</span></div></div>
+ <div class="nfrow"><div class="ncontacts"><a class="nbtn" href="mailto:Davidsilver2038@gmail.com">Написать на почту →</a><a class="nbtn wh" href="https://t.me/Su_Ole" target="_blank" rel="noopener">Телеграм ↗</a></div><span>Щуров Евгений · портфолио · 2026</span></div>
+ <p class="naddr">Почта: <a href="mailto:Davidsilver2038@gmail.com">Davidsilver2038@gmail.com</a> · Телеграм: <a href="https://t.me/Su_Ole" target="_blank" rel="noopener">t.me/Su_Ole</a></p></div>
  <div class="drips" aria-hidden="true"><i style="--x:2%;--w:46px;--h:120px;--d:0s"></i><i style="--x:9%;--w:28px;--h:70px;--d:0.12s"></i><i style="--x:15%;--w:60px;--h:170px;--d:0.05s"></i><i style="--x:24%;--w:34px;--h:96px;--d:0.2s"></i><i style="--x:31%;--w:22px;--h:52px;--d:0.08s"></i><i style="--x:38%;--w:54px;--h:148px;--d:0.16s"></i><i style="--x:47%;--w:30px;--h:84px;--d:0.02s"></i><i style="--x:54%;--w:66px;--h:190px;--d:0.1s"></i><i style="--x:63%;--w:26px;--h:60px;--d:0.22s"></i><i style="--x:69%;--w:44px;--h:130px;--d:0.06s"></i><i style="--x:77%;--w:32px;--h:78px;--d:0.18s"></i><i style="--x:84%;--w:58px;--h:160px;--d:0.03s"></i><i style="--x:92%;--w:36px;--h:104px;--d:0.14s"></i></div>
 </footer>
 <div class="nbase" aria-hidden="true"></div>
